@@ -1,0 +1,15 @@
+import random
+
+def generate_random_list():
+    random_list = [random.randint(1, 100) for _ in range(10)]
+    return random_list
+
+def calculate_average(random_list):
+    average = sum(random_list) / len(random_list)
+    return average
+
+random_numbers = generate_random_list()
+average = calculate_average(random_numbers)
+
+print("Random numbers:", random_numbers)
+print("Average:", average)
